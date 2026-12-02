@@ -1,10 +1,10 @@
-# 🚀 Projeto BI DirectQuery - PostgreSQL & Power BI (Preparação PL-300)
+# Projeto BI DirectQuery - PostgreSQL & Power BI (Preparação PL-300)
 
 Um projeto completo de Business Intelligence projetado para relatórios analíticos em **DirectQuery** conectado diretamente ao **PostgreSQL**, utilizando arquitetura **Star Schema**, containerização **Docker Alpine**, boas práticas de modelagem dimensional e preparação avançada para o exame **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**.
 
 ---
 
-## 📊 Arquitetura do Modelo Dimensional (Star Schema)
+## Arquitetura do Modelo Dimensional (Star Schema)
 
 ```mermaid
 erDiagram
@@ -117,7 +117,7 @@ erDiagram
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 projeto-bi-directquery/
@@ -149,7 +149,7 @@ projeto-bi-directquery/
 
 ---
 
-## ⚡ Volume de Dados Gerado
+## Volume de Dados Gerado
 
 - **`dw.fact_sales`**: **350.000** registros de vendas com sazonalidade, custos, descontos e margens.
 - **`dw.dim_customer`**: **10.000** clientes distribuídos em regiões e segmentos corporativos/varejo.
@@ -161,7 +161,7 @@ projeto-bi-directquery/
 
 ---
 
-## 🛠️ Como Iniciar o Projeto
+## Como Iniciar o Projeto
 
 ### 1. Pré-requisitos
 - [Docker Desktop](https://www.docker.com/) instalado e rodando.
@@ -184,7 +184,7 @@ docker exec pbi-postgres-dw psql -U postgres -d dw_sales -c "SELECT schemaname, 
 
 ---
 
-## 🔌 Conectando o Power BI Desktop (DirectQuery)
+## Conectando o Power BI Desktop (DirectQuery)
 
 1. No Power BI Desktop, selecione **Obter Dados** -> **PostgreSQL**.
 2. Parâmetros de Conexão:
@@ -198,7 +198,7 @@ docker exec pbi-postgres-dw psql -U postgres -d dw_sales -c "SELECT schemaname, 
 
 ---
 
-## ⚡ Testando Atualizações em Tempo Real no Power BI Desktop
+## Testando Atualizações em Tempo Real no Power BI Desktop
 
 Siga o passo a passo completo no manual [powerbi/PROJETO_GUIADO_POWER_BI.md](powerbi/PROJETO_GUIADO_POWER_BI.md).
 
@@ -222,7 +222,7 @@ Para validar se o DirectQuery está respondendo instantaneamente no Power BI Des
 
 ---
 
-## 🎯 Tópicos da Certificação PL-300 Cobertos
+## Tópicos da Certificação PL-300 Cobertos
 
 1. **Modelagem Dimensional Star Schema:** Eliminação de relações Snowflake normalizadas, centralizando dados em fatos e dimensões conformadas.
 2. **Otimização DirectQuery:** Uso de chaves substitutas inteiras, criação de índices B-tree nas Foreign Keys e ativação de *"Garantir Integridade Referencial"* (`INNER JOIN` folding).
@@ -233,7 +233,7 @@ Para validar se o DirectQuery está respondendo instantaneamente no Power BI Des
 
 ---
 
-## 📦 Versionamento Git e Backup no GitHub
+## Versionamento Git e Backup no GitHub
 
 Este projeto já está inicializado com repositório Git local. Para realizar o backup no seu GitHub:
 
